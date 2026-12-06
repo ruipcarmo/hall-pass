@@ -240,9 +240,9 @@ const plSpeed=()=>0.085+0.002*lvl();
 function monSpeed(g){
   if(g.st==='eyes')return 0.16;
   if(g.fr)return 0.045;
-  let s=0.068+0.0045*lvl();
+  let s=0.055+0.003*lvl();
   if(Math.round(g.y)===TUN&&(g.x<4||g.x>14))s*=0.55;
-  return Math.min(s,plSpeed()*1.02);
+  return Math.min(s,plSpeed()*0.92);
 }
 function wrap(e){if(e.x<-0.5)e.x+=COLS;if(e.x>COLS-0.5)e.x-=COLS;}
 function step(e,speed,choose){
